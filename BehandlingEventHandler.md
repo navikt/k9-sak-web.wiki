@@ -1,0 +1,1 @@
+For hver behandling finns en BehandlingEventHandler som setter opp funksjoner som benytter API endepunktene från behandlingens rest api konfigurering. Disse funksjoner blir siden brukt i komponenten BehandlingMenuIndex som består av ulike actions som kan utføres på en behandling.
