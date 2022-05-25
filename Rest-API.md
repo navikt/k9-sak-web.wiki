@@ -1,4 +1,3 @@
-# REST API
 Informasjon om Rest API i k9-sak-web.
 
 ## Sett opp API kall til en ny endepunkt
